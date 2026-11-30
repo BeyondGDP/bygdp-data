@@ -1,6 +1,7 @@
 Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings of insecurity,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Value
 2010,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.97
-2011,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.902012,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.81
+2011,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.90
+2012,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.81
 2013,"per 100,000 inhabitants",,,,,|,,,victims of intentional homicide,0.86
 2014,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.89
 2015,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,0.84
@@ -15,7 +16,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",,,,,|,,,victims of intentional homicide,0.93
 2025,"per 100,000 inhabitants",,,,,,,,victims of intentional homicide,1.33
 2010,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.75
-2011,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.722012,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.90
+2011,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.72
+2012,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.90
 2013,"per 100,000 inhabitants",13 years and younger,,,,|,,,victims of intentional homicide,0.67
 2014,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.64
 2015,"per 100,000 inhabitants",13 years and younger,,,,,,,victims of intentional homicide,0.63
@@ -45,7 +47,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",14 to under 18 years,,,,|,,,victims of intentional homicide,0.48
 2025,"per 100,000 inhabitants",14 to under 18 years,,,,,,,victims of intentional homicide,1.15
 2010,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,1.34
-2011,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,1.062012,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,0.89
+2011,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,1.06
+2012,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,0.89
 2013,"per 100,000 inhabitants",18 to under 21 years,,,,|,,,victims of intentional homicide,0.61
 2014,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,0.82
 2015,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,0.73
@@ -60,7 +63,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",18 to under 21 years,,,,|,,,victims of intentional homicide,1.11
 2025,"per 100,000 inhabitants",18 to under 21 years,,,,,,,victims of intentional homicide,1.39
 2010,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,1.01
-2011,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.962012,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.81
+2011,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.96
+2012,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.81
 2013,"per 100,000 inhabitants",21 to under 60 years,,,,|,,,victims of intentional homicide,0.87
 2014,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.93
 2015,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,0.75
@@ -75,7 +79,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",21 to under 60 years,,,,|,,,victims of intentional homicide,0.98
 2025,"per 100,000 inhabitants",21 to under 60 years,,,,,,,victims of intentional homicide,1.39
 2010,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.98
-2011,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.862012,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.83
+2011,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.86
+2012,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.83
 2013,"per 100,000 inhabitants",60 years and older,,,,|,,,victims of intentional homicide,0.98
 2014,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,0.97
 2015,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,1.10
@@ -90,7 +95,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",60 years and older,,,,|,,,victims of intentional homicide,1.07
 2025,"per 100,000 inhabitants",60 years and older,,,,,,,victims of intentional homicide,1.46
 2010,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.94
-2011,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.812012,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.71
+2011,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.81
+2012,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.71
 2013,"per 100,000 inhabitants",,female,,,|,,,victims of intentional homicide,0.80
 2014,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.82
 2015,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,0.79
@@ -105,7 +111,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",,female,,,|,,,victims of intentional homicide,0.80
 2025,"per 100,000 inhabitants",,female,,,,,,victims of intentional homicide,1.30
 2010,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,1.00
-2011,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,1.002012,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,0.90
+2011,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,1.00
+2012,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,0.90
 2013,"per 100,000 inhabitants",,male,,,|,,,victims of intentional homicide,0.90
 2014,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,0.95
 2015,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,0.86
@@ -120,7 +127,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",,male,,,|,,,victims of intentional homicide,1.07
 2025,"per 100,000 inhabitants",,male,,,,,,victims of intentional homicide,1.36
 2010,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.74
-2011,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.492012,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.80
+2011,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.49
+2012,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.80
 2013,"per 100,000 inhabitants",13 years and younger,female,,,|,,,victims of intentional homicide,0.77
 2014,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.50
 2015,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.52
@@ -135,7 +143,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",13 years and younger,female,,,|,,,victims of intentional homicide,0.38
 2025,"per 100,000 inhabitants",13 years and younger,female,,,,,,victims of intentional homicide,0.91
 2010,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.76
-2011,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.942012,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.99
+2011,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.94
+2012,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.99
 2013,"per 100,000 inhabitants",13 years and younger,male,,,|,,,victims of intentional homicide,0.57
 2014,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.77
 2015,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.73
@@ -150,7 +159,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",13 years and younger,male,,,|,,,victims of intentional homicide,0.65
 2025,"per 100,000 inhabitants",13 years and younger,male,,,,,,victims of intentional homicide,0.79
 2010,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,0.89
-2011,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,0.772012,"per 100,000 inhabitants",14 to under 18 years,female,,,‒,,,victims of intentional homicide,0.00
+2011,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,0.77
+2012,"per 100,000 inhabitants",14 to under 18 years,female,,,‒,,,victims of intentional homicide,0.00
 2013,"per 100,000 inhabitants",14 to under 18 years,female,,,|,,,victims of intentional homicide,0.26
 2014,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,0.32
 2015,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,0.58
@@ -165,7 +175,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",14 to under 18 years,female,,,|,,,victims of intentional homicide,0.47
 2025,"per 100,000 inhabitants",14 to under 18 years,female,,,,,,victims of intentional homicide,1.06
 2010,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.48
-2011,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.912012,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.28
+2011,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.91
+2012,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.28
 2013,"per 100,000 inhabitants",14 to under 18 years,male,,,|,,,victims of intentional homicide,0.49
 2014,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.61
 2015,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,0.30
@@ -180,7 +191,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",14 to under 18 years,male,,,|,,,victims of intentional homicide,0.50
 2025,"per 100,000 inhabitants",14 to under 18 years,male,,,,,,victims of intentional homicide,1.23
 2010,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,1.37
-2011,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.752012,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.79
+2011,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.75
+2012,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.79
 2013,"per 100,000 inhabitants",18 to under 21 years,female,,,|,,,victims of intentional homicide,0.50
 2014,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.76
 2015,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,0.75
@@ -195,7 +207,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",18 to under 21 years,female,,,|,,,victims of intentional homicide,1.12
 2025,"per 100,000 inhabitants",18 to under 21 years,female,,,,,,victims of intentional homicide,1.54
 2010,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,1.31
-2011,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,1.362012,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,0.98
+2011,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,1.36
+2012,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,0.98
 2013,"per 100,000 inhabitants",18 to under 21 years,male,,,|,,,victims of intentional homicide,0.71
 2014,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,0.88
 2015,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,0.70
@@ -210,7 +223,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",18 to under 21 years,male,,,|,,,victims of intentional homicide,1.11
 2025,"per 100,000 inhabitants",18 to under 21 years,male,,,,,,victims of intentional homicide,1.25
 2010,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.92
-2011,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.832012,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.64
+2011,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.83
+2012,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.64
 2013,"per 100,000 inhabitants",21 to under 60 years,female,,,|,,,victims of intentional homicide,0.74
 2014,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.84
 2015,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,0.62
@@ -225,7 +239,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",21 to under 60 years,female,,,|,,,victims of intentional homicide,0.73
 2025,"per 100,000 inhabitants",21 to under 60 years,female,,,,,,victims of intentional homicide,1.33
 2010,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,1.10
-2011,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,1.092012,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,0.98
+2011,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,1.09
+2012,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,0.98
 2013,"per 100,000 inhabitants",21 to under 60 years,male,,,|,,,victims of intentional homicide,1.00
 2014,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,1.03
 2015,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,0.87
@@ -240,7 +255,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",21 to under 60 years,male,,,|,,,victims of intentional homicide,1.23
 2025,"per 100,000 inhabitants",21 to under 60 years,male,,,,,,victims of intentional homicide,1.44
 2010,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,1.02
-2011,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,0.932012,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,0.89
+2011,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,0.93
+2012,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,0.89
 2013,"per 100,000 inhabitants",60 years and older,female,,,|,,,victims of intentional homicide,1.01
 2014,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,0.99
 2015,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,1.16
@@ -255,7 +271,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",60 years and older,female,,,|,,,victims of intentional homicide,1.08
 2025,"per 100,000 inhabitants",60 years and older,female,,,,,,victims of intentional homicide,1.42
 2010,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.93
-2011,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.772012,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.76
+2011,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.77
+2012,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.76
 2013,"per 100,000 inhabitants",60 years and older,male,,,|,,,victims of intentional homicide,0.94
 2014,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,0.95
 2015,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,1.03
@@ -270,7 +287,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,"per 100,000 inhabitants",60 years and older,male,,,|,,,victims of intentional homicide,1.06
 2025,"per 100,000 inhabitants",60 years and older,male,,,,,,victims of intentional homicide,1.50
 2010,number,,,,,,,,victims of intentional homicide,793
-2011,number,,,,,,,,victims of intentional homicide,7382012,number,,,,,,,,victims of intentional homicide,659
+2011,number,,,,,,,,victims of intentional homicide,738
+2012,number,,,,,,,,victims of intentional homicide,659
 2013,number,,,,,,,,victims of intentional homicide,682
 2014,number,,,,,,,,victims of intentional homicide,716
 2015,number,,,,,,,,victims of intentional homicide,682
@@ -285,7 +303,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,,,,,,,victims of intentional homicide,779
 2025,number,,,,,,,,victims of intentional homicide,1112
 2010,number,13 years and younger,,,,,,,victims of intentional homicide,77
-2011,number,13 years and younger,,,,,,,victims of intentional homicide,732012,number,13 years and younger,,,,,,,victims of intentional homicide,90
+2011,number,13 years and younger,,,,,,,victims of intentional homicide,73
+2012,number,13 years and younger,,,,,,,victims of intentional homicide,90
 2013,number,13 years and younger,,,,,,,victims of intentional homicide,66
 2014,number,13 years and younger,,,,,,,victims of intentional homicide,63
 2015,number,13 years and younger,,,,,,,victims of intentional homicide,62
@@ -300,7 +319,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,13 years and younger,,,,,,,victims of intentional homicide,56
 2025,number,13 years and younger,,,,,,,victims of intentional homicide,92
 2010,number,14 to under 18 years,,,,,,,victims of intentional homicide,22
-2011,number,14 to under 18 years,,,,,,,victims of intentional homicide,272012,number,14 to under 18 years,,,,,,,victims of intentional homicide,6
+2011,number,14 to under 18 years,,,,,,,victims of intentional homicide,27
+2012,number,14 to under 18 years,,,,,,,victims of intentional homicide,6
 2013,number,14 to under 18 years,,,,,,,victims of intentional homicide,12
 2014,number,14 to under 18 years,,,,,,,victims of intentional homicide,15
 2015,number,14 to under 18 years,,,,,,,victims of intentional homicide,14
@@ -315,7 +335,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,14 to under 18 years,,,,,,,victims of intentional homicide,15
 2025,number,14 to under 18 years,,,,,,,victims of intentional homicide,36
 2010,number,18 to under 21 years,,,,,,,victims of intentional homicide,38
-2011,number,18 to under 21 years,,,,,,,victims of intentional homicide,292012,number,18 to under 21 years,,,,,,,victims of intentional homicide,23
+2011,number,18 to under 21 years,,,,,,,victims of intentional homicide,29
+2012,number,18 to under 21 years,,,,,,,victims of intentional homicide,23
 2013,number,18 to under 21 years,,,,,,,victims of intentional homicide,15
 2014,number,18 to under 21 years,,,,,,,victims of intentional homicide,20
 2015,number,18 to under 21 years,,,,,,,victims of intentional homicide,18
@@ -330,7 +351,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,18 to under 21 years,,,,,,,victims of intentional homicide,27
 2025,number,18 to under 21 years,,,,,,,victims of intentional homicide,34
 2010,number,21 to under 60 years,,,,,,,victims of intentional homicide,448
-2011,number,21 to under 60 years,,,,,,,victims of intentional homicide,4242012,number,21 to under 60 years,,,,,,,victims of intentional homicide,359
+2011,number,21 to under 60 years,,,,,,,victims of intentional homicide,424
+2012,number,21 to under 60 years,,,,,,,victims of intentional homicide,359
 2013,number,21 to under 60 years,,,,,,,victims of intentional homicide,377
 2014,number,21 to under 60 years,,,,,,,victims of intentional homicide,405
 2015,number,21 to under 60 years,,,,,,,victims of intentional homicide,343
@@ -345,7 +367,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,21 to under 60 years,,,,,,,victims of intentional homicide,412
 2025,number,21 to under 60 years,,,,,,,victims of intentional homicide,579
 2010,number,60 years and older,,,,,,,victims of intentional homicide,208
-2011,number,60 years and older,,,,,,,victims of intentional homicide,1852012,number,60 years and older,,,,,,,victims of intentional homicide,181
+2011,number,60 years and older,,,,,,,victims of intentional homicide,185
+2012,number,60 years and older,,,,,,,victims of intentional homicide,181
 2013,number,60 years and older,,,,,,,victims of intentional homicide,212
 2014,number,60 years and older,,,,,,,victims of intentional homicide,213
 2015,number,60 years and older,,,,,,,victims of intentional homicide,245
@@ -360,7 +383,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,60 years and older,,,,,,,victims of intentional homicide,269
 2025,number,60 years and older,,,,,,,victims of intentional homicide,371
 2010,number,,female,,,,,,victims of intentional homicide,393
-2011,number,,female,,,,,,victims of intentional homicide,3382012,number,,female,,,,,,victims of intentional homicide,296
+2011,number,,female,,,,,,victims of intentional homicide,338
+2012,number,,female,,,,,,victims of intentional homicide,296
 2013,number,,female,,,,,,victims of intentional homicide,328
 2014,number,,female,,,,,,victims of intentional homicide,339
 2015,number,,female,,,,,,victims of intentional homicide,327
@@ -375,7 +399,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,female,,,,,,victims of intentional homicide,338
 2025,number,,female,,,,,,victims of intentional homicide,552
 2010,number,,male,,,,,,victims of intentional homicide,400
-2011,number,,male,,,,,,victims of intentional homicide,4002012,number,,male,,,,,,victims of intentional homicide,363
+2011,number,,male,,,,,,victims of intentional homicide,400
+2012,number,,male,,,,,,victims of intentional homicide,363
 2013,number,,male,,,,,,victims of intentional homicide,354
 2014,number,,male,,,,,,victims of intentional homicide,377
 2015,number,,male,,,,,,victims of intentional homicide,355
@@ -390,7 +415,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,male,,,,,,victims of intentional homicide,441
 2025,number,,male,,,,,,victims of intentional homicide,560
 2010,number,13 years and younger,female,,,,,,victims of intentional homicide,37
-2011,number,13 years and younger,female,,,,,,victims of intentional homicide,242012,number,13 years and younger,female,,,,,,victims of intentional homicide,39
+2011,number,13 years and younger,female,,,,,,victims of intentional homicide,24
+2012,number,13 years and younger,female,,,,,,victims of intentional homicide,39
 2013,number,13 years and younger,female,,,,,,victims of intentional homicide,37
 2014,number,13 years and younger,female,,,,,,victims of intentional homicide,24
 2015,number,13 years and younger,female,,,,,,victims of intentional homicide,25
@@ -405,7 +431,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,13 years and younger,female,,,,,,victims of intentional homicide,20
 2025,number,13 years and younger,female,,,,,,victims of intentional homicide,48
 2010,number,13 years and younger,male,,,,,,victims of intentional homicide,40
-2011,number,13 years and younger,male,,,,,,victims of intentional homicide,492012,number,13 years and younger,male,,,,,,victims of intentional homicide,51
+2011,number,13 years and younger,male,,,,,,victims of intentional homicide,49
+2012,number,13 years and younger,male,,,,,,victims of intentional homicide,51
 2013,number,13 years and younger,male,,,,,,victims of intentional homicide,29
 2014,number,13 years and younger,male,,,,,,victims of intentional homicide,39
 2015,number,13 years and younger,male,,,,,,victims of intentional homicide,37
@@ -420,7 +447,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,13 years and younger,male,,,,,,victims of intentional homicide,36
 2025,number,13 years and younger,male,,,,,,victims of intentional homicide,44
 2010,number,14 to under 18 years,female,,,,,,victims of intentional homicide,14
-2011,number,14 to under 18 years,female,,,,,,victims of intentional homicide,122012,number,14 to under 18 years,female,,,‒,,,victims of intentional homicide,0
+2011,number,14 to under 18 years,female,,,,,,victims of intentional homicide,12
+2012,number,14 to under 18 years,female,,,‒,,,victims of intentional homicide,0
 2013,number,14 to under 18 years,female,,,,,,victims of intentional homicide,4
 2014,number,14 to under 18 years,female,,,,,,victims of intentional homicide,5
 2015,number,14 to under 18 years,female,,,,,,victims of intentional homicide,9
@@ -435,7 +463,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,14 to under 18 years,female,,,,,,victims of intentional homicide,7
 2025,number,14 to under 18 years,female,,,,,,victims of intentional homicide,16
 2010,number,14 to under 18 years,male,,,,,,victims of intentional homicide,8
-2011,number,14 to under 18 years,male,,,,,,victims of intentional homicide,152012,number,14 to under 18 years,male,,,,,,victims of intentional homicide,6
+2011,number,14 to under 18 years,male,,,,,,victims of intentional homicide,15
+2012,number,14 to under 18 years,male,,,,,,victims of intentional homicide,6
 2013,number,14 to under 18 years,male,,,,,,victims of intentional homicide,8
 2014,number,14 to under 18 years,male,,,,,,victims of intentional homicide,10
 2015,number,14 to under 18 years,male,,,,,,victims of intentional homicide,5
@@ -450,7 +479,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,14 to under 18 years,male,,,,,,victims of intentional homicide,8
 2025,number,14 to under 18 years,male,,,,,,victims of intentional homicide,20
 2010,number,18 to under 21 years,female,,,,,,victims of intentional homicide,19
-2011,number,18 to under 21 years,female,,,,,,victims of intentional homicide,102012,number,18 to under 21 years,female,,,,,,victims of intentional homicide,10
+2011,number,18 to under 21 years,female,,,,,,victims of intentional homicide,10
+2012,number,18 to under 21 years,female,,,,,,victims of intentional homicide,10
 2013,number,18 to under 21 years,female,,,,,,victims of intentional homicide,6
 2014,number,18 to under 21 years,female,,,,,,victims of intentional homicide,9
 2015,number,18 to under 21 years,female,,,,,,victims of intentional homicide,9
@@ -465,7 +495,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,18 to under 21 years,female,,,,,,victims of intentional homicide,13
 2025,number,18 to under 21 years,female,,,,,,victims of intentional homicide,18
 2010,number,18 to under 21 years,male,,,,,,victims of intentional homicide,19
-2011,number,18 to under 21 years,male,,,,,,victims of intentional homicide,192012,number,18 to under 21 years,male,,,,,,victims of intentional homicide,13
+2011,number,18 to under 21 years,male,,,,,,victims of intentional homicide,19
+2012,number,18 to under 21 years,male,,,,,,victims of intentional homicide,13
 2013,number,18 to under 21 years,male,,,,,,victims of intentional homicide,9
 2014,number,18 to under 21 years,male,,,,,,victims of intentional homicide,11
 2015,number,18 to under 21 years,male,,,,,,victims of intentional homicide,9
@@ -480,7 +511,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,18 to under 21 years,male,,,,,,victims of intentional homicide,14
 2025,number,18 to under 21 years,male,,,,,,victims of intentional homicide,16
 2010,number,21 to under 60 years,female,,,,,,victims of intentional homicide,202
-2011,number,21 to under 60 years,female,,,,,,victims of intentional homicide,1802012,number,21 to under 60 years,female,,,,,,victims of intentional homicide,139
+2011,number,21 to under 60 years,female,,,,,,victims of intentional homicide,180
+2012,number,21 to under 60 years,female,,,,,,victims of intentional homicide,139
 2013,number,21 to under 60 years,female,,,,,,victims of intentional homicide,159
 2014,number,21 to under 60 years,female,,,,,,victims of intentional homicide,180
 2015,number,21 to under 60 years,female,,,,,,victims of intentional homicide,141
@@ -495,7 +527,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,21 to under 60 years,female,,,,,,victims of intentional homicide,150
 2025,number,21 to under 60 years,female,,,,,,victims of intentional homicide,273
 2010,number,21 to under 60 years,male,,,,,,victims of intentional homicide,246
-2011,number,21 to under 60 years,male,,,,,,victims of intentional homicide,2442012,number,21 to under 60 years,male,,,,,,victims of intentional homicide,220
+2011,number,21 to under 60 years,male,,,,,,victims of intentional homicide,244
+2012,number,21 to under 60 years,male,,,,,,victims of intentional homicide,220
 2013,number,21 to under 60 years,male,,,,,,victims of intentional homicide,218
 2014,number,21 to under 60 years,male,,,,,,victims of intentional homicide,225
 2015,number,21 to under 60 years,male,,,,,,victims of intentional homicide,202
@@ -510,7 +543,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,21 to under 60 years,male,,,,,,victims of intentional homicide,262
 2025,number,21 to under 60 years,male,,,,,,victims of intentional homicide,306
 2010,number,60 years and older,female,,,,,,victims of intentional homicide,121
-2011,number,60 years and older,female,,,,,,victims of intentional homicide,1122012,number,60 years and older,female,,,,,,victims of intentional homicide,108
+2011,number,60 years and older,female,,,,,,victims of intentional homicide,112
+2012,number,60 years and older,female,,,,,,victims of intentional homicide,108
 2013,number,60 years and older,female,,,,,,victims of intentional homicide,122
 2014,number,60 years and older,female,,,,,,victims of intentional homicide,121
 2015,number,60 years and older,female,,,,,,victims of intentional homicide,143
@@ -525,7 +559,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,60 years and older,female,,,,,,victims of intentional homicide,148
 2025,number,60 years and older,female,,,,,,victims of intentional homicide,197
 2010,number,60 years and older,male,,,,,,victims of intentional homicide,87
-2011,number,60 years and older,male,,,,,,victims of intentional homicide,732012,number,60 years and older,male,,,,,,victims of intentional homicide,73
+2011,number,60 years and older,male,,,,,,victims of intentional homicide,73
+2012,number,60 years and older,male,,,,,,victims of intentional homicide,73
 2013,number,60 years and older,male,,,,,,victims of intentional homicide,90
 2014,number,60 years and older,male,,,,,,victims of intentional homicide,92
 2015,number,60 years and older,male,,,,,,victims of intentional homicide,102
@@ -540,7 +575,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,60 years and older,male,,,,,,victims of intentional homicide,121
 2025,number,60 years and older,male,,,,,,victims of intentional homicide,174
 2010,number,,,intimate partner or family member,,,,,victims of intentional homicide,343
-2011,number,,,intimate partner or family member,,,,,victims of intentional homicide,3182012,number,,,intimate partner or family member,,,,,victims of intentional homicide,287
+2011,number,,,intimate partner or family member,,,,,victims of intentional homicide,318
+2012,number,,,intimate partner or family member,,,,,victims of intentional homicide,287
 2013,number,,,intimate partner or family member,,,,,victims of intentional homicide,308
 2014,number,,,intimate partner or family member,,,,,victims of intentional homicide,340
 2015,number,,,intimate partner or family member,,,,,victims of intentional homicide,293
@@ -555,7 +591,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,,intimate partner or family member,,,,,victims of intentional homicide,304
 2025,number,,,intimate partner or family member,,,,,victims of intentional homicide,310
 2010,number,,female,intimate partner or family member,,,,,victims of intentional homicide,232
-2011,number,,female,intimate partner or family member,,,,,victims of intentional homicide,2282012,number,,female,intimate partner or family member,,,,,victims of intentional homicide,182
+2011,number,,female,intimate partner or family member,,,,,victims of intentional homicide,228
+2012,number,,female,intimate partner or family member,,,,,victims of intentional homicide,182
 2013,number,,female,intimate partner or family member,,,,,victims of intentional homicide,224
 2014,number,,female,intimate partner or family member,,,,,victims of intentional homicide,241
 2015,number,,female,intimate partner or family member,,,,,victims of intentional homicide,210
@@ -570,7 +607,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,female,intimate partner or family member,,,,,victims of intentional homicide,203
 2025,number,,female,intimate partner or family member,,,,,victims of intentional homicide,220
 2010,number,,male,intimate partner or family member,,,,,victims of intentional homicide,111
-2011,number,,male,intimate partner or family member,,,,,victims of intentional homicide,902012,number,,male,intimate partner or family member,,,,,victims of intentional homicide,105
+2011,number,,male,intimate partner or family member,,,,,victims of intentional homicide,90
+2012,number,,male,intimate partner or family member,,,,,victims of intentional homicide,105
 2013,number,,male,intimate partner or family member,,,,,victims of intentional homicide,84
 2014,number,,male,intimate partner or family member,,,,,victims of intentional homicide,99
 2015,number,,male,intimate partner or family member,,,,,victims of intentional homicide,83
@@ -585,7 +623,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,male,intimate partner or family member,,,,,victims of intentional homicide,101
 2025,number,,male,intimate partner or family member,,,,,victims of intentional homicide,90
 2010,number,,,intimate partner,,.,,,victims of intentional homicide,
-2011,number,,,intimate partner,,.,,,victims of intentional homicide,2012,number,,,intimate partner,,,,,victims of intentional homicide,133
+2011,number,,,intimate partner,,.,,,victims of intentional homicide,
+2012,number,,,intimate partner,,,,,victims of intentional homicide,133
 2013,number,,,intimate partner,,,,,victims of intentional homicide,175
 2014,number,,,intimate partner,,,,,victims of intentional homicide,197
 2015,number,,,intimate partner,,,,,victims of intentional homicide,163
@@ -600,7 +639,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,,intimate partner,,,,,victims of intentional homicide,164
 2025,number,,,intimate partner,,,,,victims of intentional homicide,163
 2010,number,,female,intimate partner,,.,,,victims of intentional homicide,
-2011,number,,female,intimate partner,,.,,,victims of intentional homicide,2012,number,,female,intimate partner,,,,,victims of intentional homicide,113
+2011,number,,female,intimate partner,,.,,,victims of intentional homicide,
+2012,number,,female,intimate partner,,,,,victims of intentional homicide,113
 2013,number,,female,intimate partner,,,,,victims of intentional homicide,146
 2014,number,,female,intimate partner,,,,,victims of intentional homicide,167
 2015,number,,female,intimate partner,,,,,victims of intentional homicide,139
@@ -615,7 +655,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,female,intimate partner,,,,,victims of intentional homicide,138
 2025,number,,female,intimate partner,,,,,victims of intentional homicide,139
 2010,number,,male,intimate partner,,.,,,victims of intentional homicide,
-2011,number,,male,intimate partner,,.,,,victims of intentional homicide,2012,number,,male,intimate partner,,,,,victims of intentional homicide,20
+2011,number,,male,intimate partner,,.,,,victims of intentional homicide,
+2012,number,,male,intimate partner,,,,,victims of intentional homicide,20
 2013,number,,male,intimate partner,,,,,victims of intentional homicide,29
 2014,number,,male,intimate partner,,,,,victims of intentional homicide,30
 2015,number,,male,intimate partner,,,,,victims of intentional homicide,24
@@ -630,7 +671,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,male,intimate partner,,,,,victims of intentional homicide,26
 2025,number,,male,intimate partner,,,,,victims of intentional homicide,24
 2010,number,,,family member,,.,,,victims of intentional homicide,
-2011,number,,,family member,,.,,,victims of intentional homicide,2012,number,,,family member,,,,,victims of intentional homicide,154
+2011,number,,,family member,,.,,,victims of intentional homicide,
+2012,number,,,family member,,,,,victims of intentional homicide,154
 2013,number,,,family member,,,,,victims of intentional homicide,133
 2014,number,,,family member,,,,,victims of intentional homicide,143
 2015,number,,,family member,,,,,victims of intentional homicide,130
@@ -645,7 +687,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,,family member,,,,,victims of intentional homicide,140
 2025,number,,,family member,,,,,victims of intentional homicide,147
 2010,number,,female,family member,,.,,,victims of intentional homicide,
-2011,number,,female,family member,,.,,,victims of intentional homicide,2012,number,,female,family member,,,,,victims of intentional homicide,69
+2011,number,,female,family member,,.,,,victims of intentional homicide,
+2012,number,,female,family member,,,,,victims of intentional homicide,69
 2013,number,,female,family member,,,,,victims of intentional homicide,78
 2014,number,,female,family member,,,,,victims of intentional homicide,74
 2015,number,,female,family member,,,,,victims of intentional homicide,71
@@ -660,7 +703,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,female,family member,,,,,victims of intentional homicide,65
 2025,number,,female,family member,,,,,victims of intentional homicide,81
 2010,number,,male,family member,,.,,,victims of intentional homicide,
-2011,number,,male,family member,,.,,,victims of intentional homicide,2012,number,,male,family member,,,,,victims of intentional homicide,85
+2011,number,,male,family member,,.,,,victims of intentional homicide,
+2012,number,,male,family member,,,,,victims of intentional homicide,85
 2013,number,,male,family member,,,,,victims of intentional homicide,55
 2014,number,,male,family member,,,,,victims of intentional homicide,69
 2015,number,,male,family member,,,,,victims of intentional homicide,59
@@ -675,7 +719,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,number,,male,family member,,,,,victims of intentional homicide,75
 2025,number,,male,family member,,,,,victims of intentional homicide,66
 2010,percentage,,,,,0,,,victims of intentional homicide,0.00097
-2011,percentage,,,,,0,,,victims of intentional homicide,0.000922012,percentage,,,,,0,,,victims of intentional homicide,0.00082
+2011,percentage,,,,,0,,,victims of intentional homicide,0.00092
+2012,percentage,,,,,0,,,victims of intentional homicide,0.00082
 2013,percentage,,,,,0,,,victims of intentional homicide,0.00085
 2014,percentage,,,,,0,,,victims of intentional homicide,0.00088
 2015,percentage,,,,,0,,,victims of intentional homicide,0.00083
@@ -690,7 +735,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,,,,,0,,,victims of intentional homicide,0.00093
 2025,percentage,,,,,0,,,victims of intentional homicide,0.0013
 2010,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00076
-2011,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.000802012,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00099
+2011,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00080
+2012,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00099
 2013,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00073
 2014,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00069
 2015,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00067
@@ -705,7 +751,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.00052
 2025,percentage,13 years and younger,,,,0,,,victims of intentional homicide,0.0009
 2010,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00068
-2011,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.000682012,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00015
+2011,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00068
+2012,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00015
 2013,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00030
 2014,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00038
 2015,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00036
@@ -720,7 +767,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.00048
 2025,percentage,14 to under 18 years,,,,0,,,victims of intentional homicide,0.0012
 2010,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00137
-2011,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.001142012,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00093
+2011,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00114
+2012,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00093
 2013,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00061
 2014,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00081
 2015,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00070
@@ -735,7 +783,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.00111
 2025,percentage,18 to under 21 years,,,,0,,,victims of intentional homicide,0.0014
 2010,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00101
-2011,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.000982012,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00083
+2011,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00098
+2012,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00083
 2013,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00087
 2014,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00094
 2015,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00079
@@ -750,7 +799,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.00098
 2025,percentage,21 to under 60 years,,,,0,,,victims of intentional homicide,0.0014
 2010,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00097
-2011,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.000862012,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00083
+2011,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00086
+2012,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00083
 2013,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00097
 2014,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00096
 2015,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00109
@@ -765,7 +815,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.00106
 2025,percentage,60 years and older,,,,0,,,victims of intentional homicide,0.0014
 2010,percentage,,female,,,0,,,victims of intentional homicide,0.00094
-2011,percentage,,female,,,0,,,victims of intentional homicide,0.000822012,percentage,,female,,,0,,,victims of intentional homicide,0.00072
+2011,percentage,,female,,,0,,,victims of intentional homicide,0.00082
+2012,percentage,,female,,,0,,,victims of intentional homicide,0.00072
 2013,percentage,,female,,,0,,,victims of intentional homicide,0.00080
 2014,percentage,,female,,,0,,,victims of intentional homicide,0.00082
 2015,percentage,,female,,,0,,,victims of intentional homicide,0.00079
@@ -780,7 +831,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,,female,,,0,,,victims of intentional homicide,0.00080
 2025,percentage,,female,,,0,,,victims of intentional homicide,0.0013
 2010,percentage,,male,,,0,,,victims of intentional homicide,0.00100
-2011,percentage,,male,,,0,,,victims of intentional homicide,0.001022012,percentage,,male,,,0,,,victims of intentional homicide,0.00092
+2011,percentage,,male,,,0,,,victims of intentional homicide,0.00102
+2012,percentage,,male,,,0,,,victims of intentional homicide,0.00092
 2013,percentage,,male,,,0,,,victims of intentional homicide,0.00090
 2014,percentage,,male,,,0,,,victims of intentional homicide,0.00095
 2015,percentage,,male,,,0,,,victims of intentional homicide,0.00088
@@ -795,7 +847,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,,male,,,0,,,victims of intentional homicide,0.00107
 2025,percentage,,male,,,0,,,victims of intentional homicide,0.0014
 2010,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00075
-2011,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.000542012,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00088
+2011,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00054
+2012,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00088
 2013,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00084
 2014,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00054
 2015,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00055
@@ -810,7 +863,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.00038
 2025,percentage,13 years and younger,female,,,0,,,victims of intentional homicide,0.0009
 2010,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00077
-2011,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.001042012,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00109
+2011,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00104
+2012,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00109
 2013,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00062
 2014,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00084
 2015,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00077
@@ -825,7 +879,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.00065
 2025,percentage,13 years and younger,male,,,0,,,victims of intentional homicide,0.0008
 2010,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00089
-2011,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.000622012,percentage,14 to under 18 years,female,,,‒,,,victims of intentional homicide,0.00000
+2011,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00062
+2012,percentage,14 to under 18 years,female,,,‒,,,victims of intentional homicide,0.00000
 2013,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00021
 2014,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00026
 2015,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00048
@@ -840,7 +895,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.00047
 2025,percentage,14 to under 18 years,female,,,0,,,victims of intentional homicide,0.0011
 2010,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00048
-2011,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.000742012,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00029
+2011,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00074
+2012,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00029
 2013,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00039
 2014,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00049
 2015,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00025
@@ -855,7 +911,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.00050
 2025,percentage,14 to under 18 years,male,,,0,,,victims of intentional homicide,0.0012
 2010,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00140
-2011,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.000812012,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00083
+2011,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00081
+2012,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00083
 2013,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00050
 2014,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00075
 2015,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00073
@@ -870,7 +927,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.00111
 2025,percentage,18 to under 21 years,female,,,0,,,victims of intentional homicide,0.0015
 2010,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00133
-2011,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.001462012,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00102
+2011,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00146
+2012,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00102
 2013,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00072
 2014,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00087
 2015,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00066
@@ -885,7 +943,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.00110
 2025,percentage,18 to under 21 years,male,,,0,,,victims of intentional homicide,0.0012
 2010,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00093
-2011,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.000842012,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00065
+2011,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00084
+2012,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00065
 2013,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00074
 2014,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00084
 2015,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00066
@@ -900,7 +959,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.00073
 2025,percentage,21 to under 60 years,female,,,0,,,victims of intentional homicide,0.0013
 2010,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00110
-2011,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.001122012,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00101
+2011,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00112
+2012,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00101
 2013,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00100
 2014,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00103
 2015,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00091
@@ -915,7 +975,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.00123
 2025,percentage,21 to under 60 years,male,,,0,,,victims of intentional homicide,0.0015
 2010,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00101
-2011,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.000932012,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00089
+2011,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00093
+2012,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00089
 2013,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00100
 2014,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00098
 2015,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00115
@@ -930,7 +991,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2024,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.00107
 2025,percentage,60 years and older,female,,,0,,,victims of intentional homicide,0.0014
 2010,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00093
-2011,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.000772012,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00076
+2011,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00077
+2012,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00076
 2013,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00093
 2014,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00093
 2015,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00102
@@ -943,7 +1005,8 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2022,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00089
 2023,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00088
 2024,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00105
-2025,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.00152012,percentage,,,,very safe,r,,,feeling of (in)security of the population in its neighbourhood (after dark),41.6
+2025,percentage,60 years and older,male,,,0,,,victims of intentional homicide,0.0015
+2012,percentage,,,,very safe,r,,,feeling of (in)security of the population in its neighbourhood (after dark),41.6
 2017,percentage,,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),36.7
 2020,percentage,,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),25.8
 2024,percentage,,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),29.5
@@ -990,116 +1053,116 @@ Year,Units,age group,sex,typ of victim-suspect relationship,degree of feelings o
 2012,percentage,,male,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),1.9
 2017,percentage,,male,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),2.6
 2020,percentage,,male,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),2.7
-2024,percentage,,male,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),3.7
+2024,percentage,,male,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),3.7
 2012,percentage,16 to under 25 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),41.4
 2017,percentage,16 to under 25 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),38.8
 2020,percentage,16 to under 25 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),32.5
-2024,percentage,16 to under 25 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),34.5
+2024,percentage,16 to under 25 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),34.5
 2012,percentage,16 to under 25 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),37.9
 2017,percentage,16 to under 25 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),40.7
 2020,percentage,16 to under 25 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),38.2
-2024,percentage,16 to under 25 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),41.7
+2024,percentage,16 to under 25 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),41.7
 2012,percentage,16 to under 25 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),14.8
 2017,percentage,16 to under 25 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),15.0
 2020,percentage,16 to under 25 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),20.9
-2024,percentage,16 to under 25 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),17.9
+2024,percentage,16 to under 25 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),17.9
 2012,percentage,16 to under 25 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.9
 2017,percentage,16 to under 25 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.5
 2020,percentage,16 to under 25 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),8.3
-2024,percentage,16 to under 25 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.8
+2024,percentage,16 to under 25 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.8
 2012,percentage,25 to under 35 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),44.0
 2017,percentage,25 to under 35 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),39.2
 2020,percentage,25 to under 35 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),32.3
-2024,percentage,25 to under 35 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),35.6
+2024,percentage,25 to under 35 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),35.6
 2012,percentage,25 to under 35 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),43.4
 2017,percentage,25 to under 35 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.9
 2020,percentage,25 to under 35 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),43.0
-2024,percentage,25 to under 35 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),42.2
+2024,percentage,25 to under 35 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.2
 2012,percentage,25 to under 35 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),8.7
 2017,percentage,25 to under 35 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),12.9
 2020,percentage,25 to under 35 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),19.2
-2024,percentage,25 to under 35 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),16.2
+2024,percentage,25 to under 35 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),16.2
 2012,percentage,25 to under 35 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),3.9
 2017,percentage,25 to under 35 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.0
 2020,percentage,25 to under 35 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.4
-2024,percentage,25 to under 35 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),6.1
+2024,percentage,25 to under 35 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),6.1
 2012,percentage,35 to under 45 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),47.2
 2017,percentage,35 to under 45 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),40.1
 2020,percentage,35 to under 45 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),31.3
-2024,percentage,35 to under 45 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),35.6
+2024,percentage,35 to under 45 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),35.6
 2012,percentage,35 to under 45 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),41.4
 2017,percentage,35 to under 45 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),41.4
 2020,percentage,35 to under 45 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),45.5
-2024,percentage,35 to under 45 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),44.4
+2024,percentage,35 to under 45 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),44.4
 2012,percentage,35 to under 45 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),8.6
 2017,percentage,35 to under 45 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),13.3
 2020,percentage,35 to under 45 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),18.9
-2024,percentage,35 to under 45 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),15.6
+2024,percentage,35 to under 45 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),15.6
 2012,percentage,35 to under 45 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),2.8
 2017,percentage,35 to under 45 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.2
 2020,percentage,35 to under 45 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),4.3
-2024,percentage,35 to under 45 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),4.3
+2024,percentage,35 to under 45 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),4.3
 2012,percentage,45 to under 55 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),45.7
 2017,percentage,45 to under 55 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),39.9
 2020,percentage,45 to under 55 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),28.3
-2024,percentage,45 to under 55 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),32.8
+2024,percentage,45 to under 55 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),32.8
 2012,percentage,45 to under 55 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.7
 2017,percentage,45 to under 55 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.6
 2020,percentage,45 to under 55 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),46.9
-2024,percentage,45 to under 55 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),44.7
+2024,percentage,45 to under 55 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),44.7
 2012,percentage,45 to under 55 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),8.7
 2017,percentage,45 to under 55 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),12.0
 2020,percentage,45 to under 55 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),20.0
-2024,percentage,45 to under 55 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),16.9
+2024,percentage,45 to under 55 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),16.9
 2012,percentage,45 to under 55 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),2.9
 2017,percentage,45 to under 55 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.5
 2020,percentage,45 to under 55 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),4.8
-2024,percentage,45 to under 55 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.5
+2024,percentage,45 to under 55 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.5
 2012,percentage,55 to under 65 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),43.1
 2017,percentage,55 to under 65 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),37.6
 2020,percentage,55 to under 65 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),24.1
-2024,percentage,55 to under 65 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),28.7
+2024,percentage,55 to under 65 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),28.7
 2012,percentage,55 to under 65 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.1
 2017,percentage,55 to under 65 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.9
 2020,percentage,55 to under 65 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),50.3
-2024,percentage,55 to under 65 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),46.5
+2024,percentage,55 to under 65 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),46.5
 2012,percentage,55 to under 65 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),11.1
 2017,percentage,55 to under 65 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),13.9
 2020,percentage,55 to under 65 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),20.8
-2024,percentage,55 to under 65 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),19.6
+2024,percentage,55 to under 65 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),19.6
 2012,percentage,55 to under 65 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),3.8
 2017,percentage,55 to under 65 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.6
 2020,percentage,55 to under 65 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),4.8
-2024,percentage,55 to under 65 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.3
+2024,percentage,55 to under 65 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.3
 2012,percentage,65 to under 75 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),35.6
 2017,percentage,65 to under 75 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),32.8
 2020,percentage,65 to under 75 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),18.9
-2024,percentage,65 to under 75 years,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),21.5
+2024,percentage,65 to under 75 years,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),21.5
 2012,percentage,65 to under 75 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),42.2
 2017,percentage,65 to under 75 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),41.4
 2020,percentage,65 to under 75 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),49.4
-2024,percentage,65 to under 75 years,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),43.3
+2024,percentage,65 to under 75 years,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),43.3
 2012,percentage,65 to under 75 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),16.3
 2017,percentage,65 to under 75 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),18.4
 2020,percentage,65 to under 75 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),26.1
-2024,percentage,65 to under 75 years,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),25.3
+2024,percentage,65 to under 75 years,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),25.3
 2012,percentage,65 to under 75 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.9
 2017,percentage,65 to under 75 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),7.3
 2020,percentage,65 to under 75 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.7
-2024,percentage,65 to under 75 years,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),5.7
+2024,percentage,65 to under 75 years,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),5.7
 2012,percentage,75 years and older,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),26.9
 2017,percentage,75 years and older,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),25.9
 2020,percentage,75 years and older,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),11.6
-2024,percentage,75 years and older,,,very safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),18.4
+2024,percentage,75 years and older,,,very safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),18.4
 2012,percentage,75 years and older,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),37.4
 2017,percentage,75 years and older,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),40.3
 2020,percentage,75 years and older,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),48.4
-2024,percentage,75 years and older,,,safe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),43.3
-2012,percentage,75 years and older,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),24.8a
+2024,percentage,75 years and older,,,safe,,,,feeling of (in)security of the population in its neighbourhood (after dark),43.3
+2012,percentage,75 years and older,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),24.8
 2017,percentage,75 years and older,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),23.1
 2020,percentage,75 years and older,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),31.8
-2024,percentage,75 years and older,,,unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),28.8
+2024,percentage,75 years and older,,,unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),28.8
 2012,percentage,75 years and older,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),10.9
 2017,percentage,75 years and older,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),10.7
-2020,percentage,75 years and older,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),8.2
+2020,percentage,75 years and older,,,very unsafe,|,,,feeling of (in)security of the population in its neighbourhood (after dark),8.2
 2024,percentage,75 years and older,,,very unsafe,,,,feeling of (in)security of the population in its neighbourhood (after dark),9.5
