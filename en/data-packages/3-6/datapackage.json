@@ -41,7 +41,7 @@
             "title": "Age group"
           },
           {
-            "name": "lÃ¤nder",
+            "name": "länder",
             "type": "string",
             "constraints": {
               "enum": [
@@ -65,7 +65,7 @@
                 ""
               ]
             },
-            "title": "lÃ¤nder"
+            "title": "Land"
           },
           {
             "name": "GeoCode",

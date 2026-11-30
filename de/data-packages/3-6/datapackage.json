@@ -41,7 +41,7 @@
             "title": "Altersklasse"
           },
           {
-            "name": "lÃ¤nder",
+            "name": "länder",
             "type": "string",
             "constraints": {
               "enum": [
@@ -65,7 +65,7 @@
                 ""
               ]
             },
-            "title": "lÃ¤nder"
+            "title": "Bundesland"
           },
           {
             "name": "GeoCode",

@@ -38,7 +38,7 @@
             }
           },
           {
-            "name": "lÃ¤nder",
+            "name": "länder",
             "type": "string",
             "constraints": {
               "enum": [
