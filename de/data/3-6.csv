@@ -1,133 +1,235 @@
-Year,Geschlecht,Altersklasse,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
-2015,,,,,,20.0
-2016,,,,,,19.8
-2017,,,,,,18.8
-2018,,,,,,18.5
-2019,,,,,,17.3
-2020,,,|,,,20.4
-2021,,,,,,21.0
-2022,,,,,,21.1
-2023,,,,,,21.3
-2024,,,,,,21.1
-2025,,,,,,21.2
-2015,Weiblich,,,,,21.3
-2016,Weiblich,,,,,21.3
-2017,Weiblich,,,,,20.1
-2018,Weiblich,,,,,19.6
-2019,Weiblich,,,,,18.4
-2020,Weiblich,,|,,,21.2
-2021,Weiblich,,,,,21.7
-2022,Weiblich,,,,,21.9
-2023,Weiblich,,,,,22.1
-2024,Weiblich,,,,,21.9
-2025,Weiblich,,,,,21.9
-2015,Männlich,,,,,18.6
-2016,Männlich,,,,,18.3
-2017,Männlich,,,,,17.4
-2018,Männlich,,,,,17.4
-2019,Männlich,,,,,16.1
-2020,Männlich,,|,,,19.5
-2021,Männlich,,,,,20.2
-2022,Männlich,,,,,20.3
-2023,Männlich,,,,,20.5
-2024,Männlich,,,,,20.2
-2025,Männlich,,,,,20.5
-2015,,18 Jahre und jünger,,,,19.3
-2016,,18 Jahre und jünger,,,,20.6
-2017,,18 Jahre und jünger,,,,18.6
-2018,,18 Jahre und jünger,,,,17.5
-2019,,18 Jahre und jünger,,,,15.4
-2020,,18 Jahre und jünger,|,,,22.3
-2021,,18 Jahre und jünger,,,,23.7
-2022,,18 Jahre und jünger,,,,24.4
-2023,,18 Jahre und jünger,,,,23.9
-2024,,18 Jahre und jünger,,,,22.9
-2025,,18 Jahre und jünger,,,,23.5
-2015,Weiblich,18 Jahre und jünger,,,,19.3
-2016,Weiblich,18 Jahre und jünger,,,,22.0
-2017,Weiblich,18 Jahre und jünger,,,,19.5
-2018,Weiblich,18 Jahre und jünger,,,,17.3
-2019,Weiblich,18 Jahre und jünger,,,,16.1
-2020,Weiblich,18 Jahre und jünger,|,,,22.8
-2021,Weiblich,18 Jahre und jünger,,,,23.4
-2022,Weiblich,18 Jahre und jünger,,,,23.9
-2023,Weiblich,18 Jahre und jünger,,,,23.5
-2024,Weiblich,18 Jahre und jünger,,,,22.7
-2025,Weiblich,18 Jahre und jünger,,,,23.0
-2015,Männlich,18 Jahre und jünger,,,,19.3
-2016,Männlich,18 Jahre und jünger,,,,19.6
-2017,Männlich,18 Jahre und jünger,,,,17.8
-2018,Männlich,18 Jahre und jünger,,,,17.6
-2019,Männlich,18 Jahre und jünger,,,,14.8
-2020,Männlich,18 Jahre und jünger,|,,,21.9
-2021,Männlich,18 Jahre und jünger,,,,23.9
-2022,Männlich,18 Jahre und jünger,,,,24.9
-2023,Männlich,18 Jahre und jünger,,,,24.3
-2024,Männlich,18 Jahre und jünger,,,,23.1
-2025,Männlich,18 Jahre und jünger,,,,23.9
-2015,,18 bis unter 65 Jahre,,,,21.1
-2016,,18 bis unter 65 Jahre,,,,20.1
-2017,,18 bis unter 65 Jahre,,,,19.2
-2018,,18 bis unter 65 Jahre,,,,18.7
-2019,,18 bis unter 65 Jahre,,,,17.3
-2020,,18 bis unter 65 Jahre,|,,,19.6
-2021,,18 bis unter 65 Jahre,,,,20.3
-2022,,18 bis unter 65 Jahre,,,,20.6
-2023,,18 bis unter 65 Jahre,,,,20.8
-2024,,18 bis unter 65 Jahre,,,,20.5
-2025,,18 bis unter 65 Jahre,,,,20.6
-2015,Weiblich,18 bis unter 65 Jahre,,,,22.4
-2016,Weiblich,18 bis unter 65 Jahre,,,,21.3
-2017,Weiblich,18 bis unter 65 Jahre,,,,20.4
-2018,Weiblich,18 bis unter 65 Jahre,,,,19.8
-2019,Weiblich,18 bis unter 65 Jahre,,,,18.2
-2020,Weiblich,18 bis unter 65 Jahre,|,,,20.3
-2021,Weiblich,18 bis unter 65 Jahre,,,,21.1
-2022,Weiblich,18 bis unter 65 Jahre,,,,21.3
-2023,Weiblich,18 bis unter 65 Jahre,,,,21.4
-2024,Weiblich,18 bis unter 65 Jahre,,,,21.2
-2025,Weiblich,18 bis unter 65 Jahre,,,,21.2
-2015,Männlich,18 bis unter 65 Jahre,,,,19.6
-2016,Männlich,18 bis unter 65 Jahre,,,,18.7
-2017,Männlich,18 bis unter 65 Jahre,,,,18.0
-2018,Männlich,18 bis unter 65 Jahre,,,,17.4
-2019,Männlich,18 bis unter 65 Jahre,,,,16.2
-2020,Männlich,18 bis unter 65 Jahre,|,,,19.0
-2021,Männlich,18 bis unter 65 Jahre,,,,19.6
-2022,Männlich,18 bis unter 65 Jahre,,,,19.9
-2023,Männlich,18 bis unter 65 Jahre,,,,20.2
-2024,Männlich,18 bis unter 65 Jahre,,,,19.8
-2025,Männlich,18 bis unter 65 Jahre,,,,20.0
-2015,,65 Jahre und älter,,,,17.1
-2016,,65 Jahre und älter,,,,18.3
-2017,,65 Jahre und älter,,,,17.6
-2018,,65 Jahre und älter,,,,18.9
-2019,,65 Jahre und älter,,,,18.8
-2020,,65 Jahre und älter,|,,,21.0
-2021,,65 Jahre und älter,,,,20.5
-2022,,65 Jahre und älter,,,,19.8
-2023,,65 Jahre und älter,,,,20.6
-2024,,65 Jahre und älter,,,,21.2
-2025,,65 Jahre und älter,,,,21.0
-2015,Weiblich,65 Jahre und älter,,,,19.3
-2016,Weiblich,65 Jahre und älter,,,,20.7
-2017,Weiblich,65 Jahre und älter,,,,19.8
-2018,Weiblich,65 Jahre und älter,,,,20.7
-2019,Weiblich,65 Jahre und älter,,,,20.8
-2020,Weiblich,65 Jahre und älter,|,,,22.6
-2021,Weiblich,65 Jahre und älter,,,,22.1
-2022,Weiblich,65 Jahre und älter,,,,21.8
-2023,Weiblich,65 Jahre und älter,,,,22.8
-2024,Weiblich,65 Jahre und älter,,,,23.1
-2025,Weiblich,65 Jahre und älter,,,,22.8
-2015,Männlich,65 Jahre und älter,,,,14.7
-2016,Männlich,65 Jahre und älter,,,,15.6
-2017,Männlich,65 Jahre und älter,,,,15.2
-2018,Männlich,65 Jahre und älter,,,,17.1
-2019,Männlich,65 Jahre und älter,,,,16.8
-2020,Männlich,65 Jahre und älter,|,,,19.0
-2021,Männlich,65 Jahre und älter,,,,18.5
-2022,Männlich,65 Jahre und älter,,,,17.4
-2023,Männlich,65 Jahre und älter,,,,17.9
-2024,Männlich,65 Jahre und älter,,,,18.7
-2025,Männlich,65 Jahre und älter,,,,18.7
+Year,Geschlecht,Altersklasse,lÃ¤nder,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Value
+2015,,,,,,,,20.0
+2016,,,,,,,,19.8
+2017,,,,,,,,18.8
+2018,,,,,,,,18.5
+2019,,,,,,,,17.3
+2020,,,,,|,,,20.4
+2021,,,,,,,,21.0
+2022,,,,,,,,21.1
+2023,,,,,,,,21.3
+2024,,,,,,,,21.1
+2025,,,,,,,,21.2
+2015,Weiblich,,,,,,,21.3
+2016,Weiblich,,,,,,,21.3
+2017,Weiblich,,,,,,,20.1
+2018,Weiblich,,,,,,,19.6
+2019,Weiblich,,,,,,,18.4
+2020,Weiblich,,,,|,,,21.2
+2021,Weiblich,,,,,,,21.7
+2022,Weiblich,,,,,,,21.9
+2023,Weiblich,,,,,,,22.1
+2024,Weiblich,,,,,,,21.9
+2025,Weiblich,,,,,,,21.9
+2015,Männlich,,,,,,,18.6
+2016,Männlich,,,,,,,18.3
+2017,Männlich,,,,,,,17.4
+2018,Männlich,,,,,,,17.4
+2019,Männlich,,,,,,,16.1
+2020,Männlich,,,,|,,,19.5
+2021,Männlich,,,,,,,20.2
+2022,Männlich,,,,,,,20.3
+2023,Männlich,,,,,,,20.5
+2024,Männlich,,,,,,,20.2
+2025,Männlich,,,,,,,20.5
+2015,,18 Jahre und jünger,,,,,,19.3
+2016,,18 Jahre und jünger,,,,,,20.6
+2017,,18 Jahre und jünger,,,,,,18.6
+2018,,18 Jahre und jünger,,,,,,17.5
+2019,,18 Jahre und jünger,,,,,,15.4
+2020,,18 Jahre und jünger,,,|,,,22.3
+2021,,18 Jahre und jünger,,,,,,23.7
+2022,,18 Jahre und jünger,,,,,,24.4
+2023,,18 Jahre und jünger,,,,,,23.9
+2024,,18 Jahre und jünger,,,,,,22.9
+2025,,18 Jahre und jünger,,,,,,23.5
+2015,Weiblich,18 Jahre und jünger,,,,,,19.3
+2016,Weiblich,18 Jahre und jünger,,,,,,22.0
+2017,Weiblich,18 Jahre und jünger,,,,,,19.5
+2018,Weiblich,18 Jahre und jünger,,,,,,17.3
+2019,Weiblich,18 Jahre und jünger,,,,,,16.1
+2020,Weiblich,18 Jahre und jünger,,,|,,,22.8
+2021,Weiblich,18 Jahre und jünger,,,,,,23.4
+2022,Weiblich,18 Jahre und jünger,,,,,,23.9
+2023,Weiblich,18 Jahre und jünger,,,,,,23.5
+2024,Weiblich,18 Jahre und jünger,,,,,,22.7
+2025,Weiblich,18 Jahre und jünger,,,,,,23.0
+2015,Männlich,18 Jahre und jünger,,,,,,19.3
+2016,Männlich,18 Jahre und jünger,,,,,,19.6
+2017,Männlich,18 Jahre und jünger,,,,,,17.8
+2018,Männlich,18 Jahre und jünger,,,,,,17.6
+2019,Männlich,18 Jahre und jünger,,,,,,14.8
+2020,Männlich,18 Jahre und jünger,,,|,,,21.9
+2021,Männlich,18 Jahre und jünger,,,,,,23.9
+2022,Männlich,18 Jahre und jünger,,,,,,24.9
+2023,Männlich,18 Jahre und jünger,,,,,,24.3
+2024,Männlich,18 Jahre und jünger,,,,,,23.1
+2025,Männlich,18 Jahre und jünger,,,,,,23.9
+2015,,18 bis unter 65 Jahre,,,,,,21.1
+2016,,18 bis unter 65 Jahre,,,,,,20.1
+2017,,18 bis unter 65 Jahre,,,,,,19.2
+2018,,18 bis unter 65 Jahre,,,,,,18.7
+2019,,18 bis unter 65 Jahre,,,,,,17.3
+2020,,18 bis unter 65 Jahre,,,|,,,19.6
+2021,,18 bis unter 65 Jahre,,,,,,20.3
+2022,,18 bis unter 65 Jahre,,,,,,20.6
+2023,,18 bis unter 65 Jahre,,,,,,20.8
+2024,,18 bis unter 65 Jahre,,,,,,20.5
+2025,,18 bis unter 65 Jahre,,,,,,20.6
+2015,Weiblich,18 bis unter 65 Jahre,,,,,,22.4
+2016,Weiblich,18 bis unter 65 Jahre,,,,,,21.3
+2017,Weiblich,18 bis unter 65 Jahre,,,,,,20.4
+2018,Weiblich,18 bis unter 65 Jahre,,,,,,19.8
+2019,Weiblich,18 bis unter 65 Jahre,,,,,,18.2
+2020,Weiblich,18 bis unter 65 Jahre,,,|,,,20.3
+2021,Weiblich,18 bis unter 65 Jahre,,,,,,21.1
+2022,Weiblich,18 bis unter 65 Jahre,,,,,,21.3
+2023,Weiblich,18 bis unter 65 Jahre,,,,,,21.4
+2024,Weiblich,18 bis unter 65 Jahre,,,,,,21.2
+2025,Weiblich,18 bis unter 65 Jahre,,,,,,21.2
+2015,Männlich,18 bis unter 65 Jahre,,,,,,19.6
+2016,Männlich,18 bis unter 65 Jahre,,,,,,18.7
+2017,Männlich,18 bis unter 65 Jahre,,,,,,18.0
+2018,Männlich,18 bis unter 65 Jahre,,,,,,17.4
+2019,Männlich,18 bis unter 65 Jahre,,,,,,16.2
+2020,Männlich,18 bis unter 65 Jahre,,,|,,,19.0
+2021,Männlich,18 bis unter 65 Jahre,,,,,,19.6
+2022,Männlich,18 bis unter 65 Jahre,,,,,,19.9
+2023,Männlich,18 bis unter 65 Jahre,,,,,,20.2
+2024,Männlich,18 bis unter 65 Jahre,,,,,,19.8
+2025,Männlich,18 bis unter 65 Jahre,,,,,,20.0
+2015,,65 Jahre und älter,,,,,,17.1
+2016,,65 Jahre und älter,,,,,,18.3
+2017,,65 Jahre und älter,,,,,,17.6
+2018,,65 Jahre und älter,,,,,,18.9
+2019,,65 Jahre und älter,,,,,,18.8
+2020,,65 Jahre und älter,,,|,,,21.0
+2021,,65 Jahre und älter,,,,,,20.5
+2022,,65 Jahre und älter,,,,,,19.8
+2023,,65 Jahre und älter,,,,,,20.6
+2024,,65 Jahre und älter,,,,,,21.2
+2025,,65 Jahre und älter,,,,,,21.0
+2015,Weiblich,65 Jahre und älter,,,,,,19.3
+2016,Weiblich,65 Jahre und älter,,,,,,20.7
+2017,Weiblich,65 Jahre und älter,,,,,,19.8
+2018,Weiblich,65 Jahre und älter,,,,,,20.7
+2019,Weiblich,65 Jahre und älter,,,,,,20.8
+2020,Weiblich,65 Jahre und älter,,,|,,,22.6
+2021,Weiblich,65 Jahre und älter,,,,,,22.1
+2022,Weiblich,65 Jahre und älter,,,,,,21.8
+2023,Weiblich,65 Jahre und älter,,,,,,22.8
+2024,Weiblich,65 Jahre und älter,,,,,,23.1
+2025,Weiblich,65 Jahre und älter,,,,,,22.8
+2015,Männlich,65 Jahre und älter,,,,,,14.7
+2016,Männlich,65 Jahre und älter,,,,,,15.6
+2017,Männlich,65 Jahre und älter,,,,,,15.2
+2018,Männlich,65 Jahre und älter,,,,,,17.1
+2019,Männlich,65 Jahre und älter,,,,,,16.8
+2020,Männlich,65 Jahre und älter,,,|,,,19.0
+2021,Männlich,65 Jahre und älter,,,,,,18.5
+2022,Männlich,65 Jahre und älter,,,,,,17.4
+2023,Männlich,65 Jahre und älter,,,,,,17.9
+2024,Männlich,65 Jahre und älter,,,,,,18.7
+2025,Männlich,65 Jahre und älter,,,,,,18.7
+2015,Weiblich,65 Jahre und älter,,,,19.3,,
+2016,Weiblich,65 Jahre und älter,,,,20.7,,
+2017,Weiblich,65 Jahre und älter,,,,19.8,,
+2018,Weiblich,65 Jahre und älter,,,,20.7,,
+2019,Weiblich,65 Jahre und älter,,,,20.8,,
+2020,Weiblich,65 Jahre und älter,|,,,22.6,,
+2021,Weiblich,65 Jahre und älter,,,,22.1,,
+2022,Weiblich,65 Jahre und älter,,,,21.8,,
+2023,Weiblich,65 Jahre und älter,,,,22.8,,
+2024,Weiblich,65 Jahre und älter,,,,23.1,,
+2025,Weiblich,65 Jahre und älter,,,,22.8,,
+2015,Männlich,65 Jahre und älter,,,,14.7,,
+2016,Männlich,65 Jahre und älter,,,,15.6,,
+2017,Männlich,65 Jahre und älter,,,,15.2,,
+2018,Männlich,65 Jahre und älter,,,,17.1,,
+2019,Männlich,65 Jahre und älter,,,,16.8,,
+2020,Männlich,65 Jahre und älter,|,,,19.0,,
+2021,Männlich,65 Jahre und älter,,,,18.5,,
+2022,Männlich,65 Jahre und älter,,,,17.4,,
+2023,Männlich,65 Jahre und älter,,,,17.9,,
+2024,Männlich,65 Jahre und älter,,,,18.7,,
+2025,Männlich,65 Jahre und älter,,,,18.7,,
+2021,,,Baden-Württemberg,code08,,,,15.6
+2022,,,Baden-Württemberg,code08,,,,17.0
+2023,,,Baden-Württemberg,code08,,,,18.2
+2024,,,Baden-Württemberg,code08,,,,18.8
+2025,,,Baden-Württemberg,code08,,,,18.1
+2021,,,Bayern,code09,,,,16.7
+2022,,,Bayern,code09,,,,15.9
+2023,,,Bayern,code09,,,,16.1
+2024,,,Bayern,code09,,,,15.2
+2025,,,Bayern,code09,,,,15.9
+2021,,,Berlin,code11,,,,24.6
+2022,,,Berlin,code11,,,,22.1
+2023,,,Berlin,code11,,,,21.5
+2024,,,Berlin,code11,,,,21.5
+2025,,,Berlin,code11,,,,24.4
+2021,,,Brandenburg,code12,,,,19.6
+2022,,,Brandenburg,code12,,,,17.7
+2023,,,Brandenburg,code12,,,,20.0
+2024,,,Brandenburg,code12,,,,19.3
+2025,,,Brandenburg,code12,,,,19.6
+2021,,,Bremen,code04,,,,37.3
+2022,,,Bremen,code04,,,,32.4
+2023,,,Bremen,code04,,,,32.3
+2024,,,Bremen,code04,,,,34.9
+2025,,,Bremen,code04,,,,35.4
+2021,,,Hamburg,code02,,,,25.0
+2022,,,Hamburg,code02,,,,26.3
+2023,,,Hamburg,code02,,,,25.6
+2024,,,Hamburg,code02,,,,24.5
+2025,,,Hamburg,code02,,,,23.8
+2021,,,Hessen,code06,,,,23.5
+2022,,,Hessen,code06,,,,23.9
+2023,,,Hessen,code06,,,,22.9
+2024,,,Hessen,code06,,,,22.5
+2025,,,Hessen,code06,,,,22.3
+2021,,,Mecklenburg-Vorpommern,code13,,,,18.8
+2022,,,Mecklenburg-Vorpommern,code13,,,,23.6
+2023,,,Mecklenburg-Vorpommern,code13,,,,23.9
+2024,,,Mecklenburg-Vorpommern,code13,,,,22.4
+2025,,,Mecklenburg-Vorpommern,code13,,,,21.5
+2021,,,Niedersachsen,code03,,,,23.1
+2022,,,Niedersachsen,code03,,,,23.3
+2023,,,Niedersachsen,code03,,,,22.7
+2024,,,Niedersachsen,code03,,,,23.4
+2025,,,Niedersachsen,code03,,,,22.9
+2021,,,Nordrhein-Westfalen,code05,,,,24.0
+2022,,,Nordrhein-Westfalen,code05,,,,25.5
+2023,,,Nordrhein-Westfalen,code05,,,,25.2
+2024,,,Nordrhein-Westfalen,code05,,,,24.0
+2025,,,Nordrhein-Westfalen,code05,,,,24.0
+2021,,,Rheinland-Pfalz,code07,,,,21.0
+2022,,,Rheinland-Pfalz,code07,,,,18.5
+2023,,,Rheinland-Pfalz,code07,,,,19.9
+2024,,,Rheinland-Pfalz,code07,,,,22.0
+2025,,,Rheinland-Pfalz,code07,,,,22.0
+2021,,,Saarland,code10,,,,22.6
+2022,,,Saarland,code10,,,,22.7
+2023,,,Saarland,code10,,,,20.8
+2024,,,Saarland,code10,,,,21.9
+2025,,,Saarland,code10,,,,22.2
+2021,,,Sachsen,code14,,,,19.3
+2022,,,Sachsen,code14,,,,18.2
+2023,,,Sachsen,code14,,,,19.7
+2024,,,Sachsen,code14,,,,19.8
+2025,,,Sachsen,code14,,,,19.8
+2021,,,Sachsen-Anhalt,code15,,,,23.4
+2022,,,Sachsen-Anhalt,code15,,,,25.3
+2023,,,Sachsen-Anhalt,code15,,,,28.2
+2024,,,Sachsen-Anhalt,code15,,,,25.9
+2025,,,Sachsen-Anhalt,code15,,,,24.1
+2021,,,Schleswig-Holstein,code01,,,,20.6
+2022,,,Schleswig-Holstein,code01,,,,20.0
+2023,,,Schleswig-Holstein,code01,,,,19.4
+2024,,,Schleswig-Holstein,code01,,,,19.8
+2025,,,Schleswig-Holstein,code01,,,,20.9
+2021,,,Thüringen,code16,,,,22.9
+2022,,,Thüringen,code16,,,,21.0
+2023,,,Thüringen,code16,,,,22.1
+2024,,,Thüringen,code16,,,,22.2
+2025,,,Thüringen,code16,,,,23.4
