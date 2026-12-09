@@ -11,10 +11,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,,,,,,Unadjusted Gender Pay Gap,19.0
 2020,Percentage,,,,,,,Unadjusted Gender Pay Gap,18.0
 2021,Percentage,,,,,,,Unadjusted Gender Pay Gap,18.0
-2022,Percentage,,,,|,,,Unadjusted Gender Pay Gap,18.0
+2022,Percentage,,,,,,,Unadjusted Gender Pay Gap,18.0
 2023,Percentage,,,,,,,Unadjusted Gender Pay Gap,18.0
 2024,Percentage,,,,,,,Unadjusted Gender Pay Gap,16.0
 2025,Percentage,,,,,,,Unadjusted Gender Pay Gap,16.0
+2026,Percentage,,,,,,,Unadjusted Gender Pay Gap,15.0
 2010,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,27.0
 2011,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,27.0
 2012,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,27.0
@@ -27,10 +28,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,23.0
 2020,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,23.0
 2021,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,22.0
-2022,Percentage,,Baden-Württemberg,code08,|,,,Unadjusted Gender Pay Gap,23.0
+2022,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,23.0
 2023,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,22.0
 2024,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,19.0
 2025,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,20.0
+2026,Percentage,,Baden-Württemberg,code08,,,,Unadjusted Gender Pay Gap,19.0
 2010,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,26.0
 2011,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,25.0
 2012,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,25.0
@@ -43,10 +45,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,23.0
 2020,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,22.0
 2021,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,21.0
-2022,Percentage,,Bavaria,code09,|,,,Unadjusted Gender Pay Gap,21.0
+2022,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,21.0
 2023,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,21.0
 2024,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,18.0
 2025,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,19.0
+2026,Percentage,,Bavaria,code09,,,,Unadjusted Gender Pay Gap,17.0
 2010,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,14.0
 2011,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,15.0
 2012,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,15.0
@@ -59,10 +62,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
 2020,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
 2021,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
-2022,Percentage,,Berlin,code11,|,,,Unadjusted Gender Pay Gap,10.0
+2022,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
 2023,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,11.0
 2024,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
 2025,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
+2026,Percentage,,Berlin,code11,,,,Unadjusted Gender Pay Gap,10.0
 2010,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,7.0
 2011,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,6.0
 2012,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,7.0
@@ -75,10 +79,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,7.0
 2020,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,6.0
 2021,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,5.0
-2022,Percentage,,Brandenburg,code12,|,,,Unadjusted Gender Pay Gap,6.0
+2022,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,6.0
 2023,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,4.0
 2024,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,2.0
 2025,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,4.0
+2026,Percentage,,Brandenburg,code12,,,,Unadjusted Gender Pay Gap,5.0
 2010,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,24.0
 2011,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,24.0
 2012,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,27.0
@@ -91,10 +96,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,25.0
 2020,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,22.0
 2021,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,22.0
-2022,Percentage,,Bremen,code04,|,,,Unadjusted Gender Pay Gap,20.0
+2022,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,20.0
 2023,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,19.0
 2024,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,17.0
 2025,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,14.0
+2026,Percentage,,Bremen,code04,,,,Unadjusted Gender Pay Gap,15.0
 2010,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,23.0
 2011,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,22.0
 2012,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,24.0
@@ -107,10 +113,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,21.0
 2020,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,21.0
 2021,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,21.0
-2022,Percentage,,Hamburg,code02,|,,,Unadjusted Gender Pay Gap,18.0
+2022,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,18.0
 2023,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,18.0
 2024,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,18.0
 2025,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,17.0
+2026,Percentage,,Hamburg,code02,,,,Unadjusted Gender Pay Gap,14.0
 2010,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,25.0
 2011,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,25.0
 2012,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,24.0
@@ -123,10 +130,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,19.0
 2020,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,18.0
 2021,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,18.0
-2022,Percentage,,Hesse,code06,|,,,Unadjusted Gender Pay Gap,21.0
+2022,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,21.0
 2023,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,20.0
 2024,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,19.0
 2025,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,19.0
+2026,Percentage,,Hesse,code06,,,,Unadjusted Gender Pay Gap,16.0
 2010,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,4.0
 2011,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,6.0
 2012,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,7.0
@@ -139,10 +147,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,6.0
 2020,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,6.0
 2021,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,5.0
-2022,Percentage,,Mecklenburg Western Pomerania,code13,|,,,Unadjusted Gender Pay Gap,6.0
+2022,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,6.0
 2023,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,7.0
 2024,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,7.0
 2025,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,4.0
+2026,Percentage,,Mecklenburg Western Pomerania,code13,,,,Unadjusted Gender Pay Gap,5.0
 2010,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,22.0
 2011,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,22.0
 2012,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,21.0
@@ -155,10 +164,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,21.0
 2020,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,19.0
 2021,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,19.0
-2022,Percentage,,Lower Saxony,code03,|,,,Unadjusted Gender Pay Gap,18.0
+2022,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,18.0
 2023,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,18.0
 2024,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,15.0
 2025,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,16.0
+2026,Percentage,,Lower Saxony,code03,,,,Unadjusted Gender Pay Gap,14.0
 2010,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,23.0
 2011,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,23.0
 2012,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,24.0
@@ -171,10 +181,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,19.0
 2020,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,18.0
 2021,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,17.0
-2022,Percentage,,North Rhine-Westphalia,code05,|,,,Unadjusted Gender Pay Gap,17.0
+2022,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,17.0
 2023,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,17.0
 2024,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,16.0
 2025,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,15.0
+2026,Percentage,,North Rhine-Westphalia,code05,,,,Unadjusted Gender Pay Gap,15.0
 2010,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,22.0
 2011,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,22.0
 2012,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,22.0
@@ -187,10 +198,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,17.0
 2020,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,15.0
 2021,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,15.0
-2022,Percentage,,Rhineland Palatinate,code07,|,,,Unadjusted Gender Pay Gap,15.0
+2022,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,15.0
 2023,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,15.0
 2024,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,14.0
 2025,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,14.0
+2026,Percentage,,Rhineland Palatinate,code07,,,,Unadjusted Gender Pay Gap,14.0
 2010,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,25.0
 2011,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,25.0
 2012,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,25.0
@@ -203,10 +215,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,22.0
 2020,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,20.0
 2021,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,20.0
-2022,Percentage,,Saarland,code10,|,,,Unadjusted Gender Pay Gap,18.0
+2022,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,18.0
 2023,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,18.0
 2024,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,16.0
 2025,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,16.0
+2026,Percentage,,Saarland,code10,,,,Unadjusted Gender Pay Gap,14.0
 2010,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,9.0
 2011,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,10.0
 2012,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,11.0
@@ -219,10 +232,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,7.0
 2020,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,7.0
 2021,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,6.0
-2022,Percentage,,Saxony,code14,|,,,Unadjusted Gender Pay Gap,8.0
+2022,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,8.0
 2023,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,9.0
 2024,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,7.0
 2025,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,6.0
+2026,Percentage,,Saxony,code14,,,,Unadjusted Gender Pay Gap,6.0
 2010,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,4.0
 2011,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,5.0
 2012,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,5.0
@@ -235,10 +249,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,7.0
 2020,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,8.0
 2021,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,7.0
-2022,Percentage,,Saxony-Anhalt,code15,|,,,Unadjusted Gender Pay Gap,6.0
+2022,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,6.0
 2023,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,5.0
 2024,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,4.0
 2025,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,4.0
+2026,Percentage,,Saxony-Anhalt,code15,,,,Unadjusted Gender Pay Gap,5.0
 2010,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,18.0
 2011,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,17.0
 2012,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,18.0
@@ -251,10 +266,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,13.0
 2020,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,13.0
 2021,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,12.0
-2022,Percentage,,Schleswig-Holstein,code01,|,,,Unadjusted Gender Pay Gap,12.0
+2022,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,12.0
 2023,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,12.0
 2024,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,11.0
 2025,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,12.0
+2026,Percentage,,Schleswig-Holstein,code01,,,,Unadjusted Gender Pay Gap,12.0
 2010,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,6.0
 2011,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,7.0
 2012,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,8.0
@@ -267,10 +283,11 @@ Year,Units,Sex,Land,GeoCode,COMMENT_OBS_0,COMMENT_OBS_1,COMMENT_OBS_2,Series,Val
 2019,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,6.0
 2020,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,5.0
 2021,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,5.0
-2022,Percentage,,Thuringia,code16,|,,,Unadjusted Gender Pay Gap,7.0
+2022,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,7.0
 2023,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,7.0
 2024,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,6.0
 2025,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,5.0
+2026,Percentage,,Thuringia,code16,,,,Unadjusted Gender Pay Gap,5.0
 2010,EUR per hour,,,,.,,,Average gross hourly wages for employment relationships,
 2011,EUR per hour,,,,.,,,Average gross hourly wages for employment relationships,
 2012,EUR per hour,,,,.,,,Average gross hourly wages for employment relationships,
